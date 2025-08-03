@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GIS Task</title>
+
+    <link
+      rel="stylesheet"
+      href="https://js.arcgis.com/4.29/esri/themes/light/main.css"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <section id="welcomeSection">
+      <div class="welcome-content">
+        <h1>Geographic Points Submission</h1>
+        <p>
+          A web application to submit and visualize geographic points on a map.
+        </p>
+        <a href="#mapSection" class="cta-button">Start Now</a>
+      </div>
+    </section>
+
+    <section id="mapSection">
+      <div id="appContainer">
+        <div id="viewDiv"></div>
+
+        <div id="formDiv">
+          <h3>Add New Point</h3>
+          <form id="addPointForm">
+            <div class="form-group">
+              <label for="input-name">Name</label>
+              <input
+                type="text"
+                id="input-name"
+                placeholder="e.g., Dubai Mall"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="input-lat">Latitude</label>
+              <input
+                type="number"
+                id="input-lat"
+                step="any"
+                placeholder="e.g., 25.198"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="input-lng">Longitude</label>
+              <input
+                type="number"
+                id="input-lng"
+                step="any"
+                placeholder="e.g., 55.279"
+                required
+              />
+            </div>
+            <button type="submit">Add Point</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://js.arcgis.com/4.29/"></script>
+    <script src="main.js"></script>
+  </body>
+</html>
